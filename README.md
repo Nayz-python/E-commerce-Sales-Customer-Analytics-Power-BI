@@ -1,6 +1,3 @@
-# E-commerce-Sales-Customer-Analytics-Power-BI
-End-to-end 3-page Power BI analytics report analyzing E-Commerce sales performance, revenue leakage, customer retention, and product inventory health using custom DAX measures and a relational star schema.
-
 
 # E-Commerce Sales, Customer Retention & Inventory Analytics
 
@@ -47,7 +44,7 @@ This report is split into three focused pages, each built to give a clear view o
 
 ### 1. Executive Sales Overview
 
-![Sales Overview](images/Sales%20Overview.PNG)
+![Sales Overview](images/Sales-%20Overview.PNG)
 
 * **Revenue Leakage Tracking:** Compares Gross Revenue against Net Realized Revenue so stakeholders can clearly see how much margin is lost to discounts and cancellations.
 * **Coupon & Payment Insights:** Evaluates how promo codes (`No Coupon`, `SAVE10`, `FLAT50`, `DIWALI100`) and payment modes impact order volume and Average Order Value (AOV).
@@ -67,7 +64,7 @@ This report is split into three focused pages, each built to give a clear view o
 
 ### 3. Products & Inventory Performance
 
-![Products Inventory](images/Products%20Inventory.PNG)
+![Products Inventory](images/Products-%20Inventory.PNG)
 
 * **Review-Weighted Rating:** Uses a review-weighted DAX formula (`SUMX` of rating × total reviews divided by total reviews) so products with only a handful of reviews do not skew true customer satisfaction.
 * **Category Discount Dependency:** Pairs category net revenue with average discount percentage to spot categories that depend heavily on markdowns to sell.
