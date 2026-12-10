@@ -2,10 +2,6 @@
 End-to-end 3-page Power BI analytics report analyzing E-Commerce sales performance, revenue leakage, customer retention, and product inventory health using custom DAX measures and a relational star schema.
 
 
-# E-commerce-Sales-Customer-Analytics-Power-BI
-End-to-end 3-page Power BI analytics report analyzing E-Commerce sales performance, revenue leakage, customer retention, and product inventory health using custom DAX measures and a relational star schema.
-
-
 # E-Commerce Sales, Customer Retention & Inventory Analytics
 
 Hi! This is a three-page Power BI project I built to analyze sales realization, repeat customer behavior, and inventory health across an Indian e-commerce dataset. Instead of stopping at simple revenue totals, I designed the report to answer practical business questions—like how much money is lost to discounts, whether loyalty tiers actually drive repeat orders, and which products are close to running out of stock.
@@ -71,7 +67,7 @@ This report is split into three focused pages, each built to give a clear view o
 
 ### 3. Products & Inventory Performance
 
-![Products & Inventory Performance](images/Products%20&%20Inventory%20Performance.PNG)
+![Products Inventory](images/Products%20Inventory.PNG)
 
 * **Review-Weighted Rating:** Uses a review-weighted DAX formula (`SUMX` of rating × total reviews divided by total reviews) so products with only a handful of reviews do not skew true customer satisfaction.
 * **Category Discount Dependency:** Pairs category net revenue with average discount percentage to spot categories that depend heavily on markdowns to sell.
@@ -90,5 +86,16 @@ The goal of this report is to help decision-makers move from raw transactional s
 **Explore the Report Files:**
 * [View Interactive Power BI File (.pbix) & PDF Report](BI%20Report/)
 * [View Project Datasets](Dataset/)
+
+---
+
+## About Me
+
+Hi! I'm a B.Sc.Graduate & I really enjoy building clean, practical dashboards that turn messy data into clear & actionable insights. and super passionate about data & its tools.
+
+feel free to connect with mee on the following platforms:
+* **GitHub:** [github.com/Nayz-python](https://github.com/Nayz-python)
+* **LinkedIn:** [https://www.linkedin.com/in/nayz077]
+* **Email:** [nayeemazafar03@gmail.com]
 
 ---
