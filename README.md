@@ -7,4 +7,4 @@ End-to-end 3-page Power BI analytics report analyzing E-Commerce sales performan
 
 ![Products Inventory](images/Products-Inventory.PNG)
 
-![data model schema](images/data-model%20schema.PNG)
+![data model schema](images/data-model-%20schema.PNG)
