@@ -54,7 +54,7 @@ This report is split into three focused pages, each built to give a clear view o
 
 ### 2. Customer Retention & Behavior
 
-![Customers Retention](Images/Customers%20Retention.PNG)
+![Customers Retention](Images/Customer%20Retention.PNG)
 
 * **Repeat Buyer Health:** Tracks **Repeat Customer Rate %**, **Orders per Customer**, and **Revenue per Customer (ARPU)** to distinguish one-time discount shoppers from loyal buyers.
 * **Loyalty Tier Breakdown:** Measures revenue share across `Platinum`, `Gold`, and `Silver` tiers to check how heavily the business relies on top-tier members.
