@@ -9,7 +9,7 @@ Hi! This is a three-page Power BI project I built to analyze sales realization, 
 
 To keep calculations fast and accurate across all three pages, I structured the raw CSV files into a clean **Star Schema** in Power BI:
 
-![model schema](images/model-%20schema.PNG)
+![model schema](Images/model_schema.PNG)
 
 * **Fact Table (`SALES`):** Stores order-level transactions, quantities, gross revenue, net revenue, coupon codes, payment modes, and order dates.
 * **Dimension Tables (`CUSTOMERS` & `PRODUCTS`):** Connected to `SALES` via one-to-many (`1:*`) relationships using `CUSTOMER_ID` and `PRODUCT_ID` so every slicer filters all visuals dynamically.
@@ -44,7 +44,7 @@ This report is split into three focused pages, each built to give a clear view o
 
 ### 1. Executive Sales Overview
 
-![Sales Overview](images/Sales_Overview.PNG)
+![Sales Overview](Images/Sales_Overview.PNG)
 
 * **Revenue Leakage Tracking:** Compares Gross Revenue against Net Realized Revenue so stakeholders can clearly see how much margin is lost to discounts and cancellations.
 * **Coupon & Payment Insights:** Evaluates how promo codes (`No Coupon`, `SAVE10`, `FLAT50`, `DIWALI100`) and payment modes impact order volume and Average Order Value (AOV).
@@ -54,7 +54,7 @@ This report is split into three focused pages, each built to give a clear view o
 
 ### 2. Customer Retention & Behavior
 
-![Customers Retention](images/Customers%20Retention.PNG)
+![Customers Retention](Images/Customers%20Retention.PNG)
 
 * **Repeat Buyer Health:** Tracks **Repeat Customer Rate %**, **Orders per Customer**, and **Revenue per Customer (ARPU)** to distinguish one-time discount shoppers from loyal buyers.
 * **Loyalty Tier Breakdown:** Measures revenue share across `Platinum`, `Gold`, and `Silver` tiers to check how heavily the business relies on top-tier members.
@@ -64,7 +64,7 @@ This report is split into three focused pages, each built to give a clear view o
 
 ### 3. Products & Inventory Performance
 
-![Products Inventory](images/Products_Inventory.PNG)
+![Products Inventory](Images/Products_Inventory.PNG)
 
 * **Review-Weighted Rating:** Uses a review-weighted DAX formula (`SUMX` of rating × total reviews divided by total reviews) so products with only a handful of reviews do not skew true customer satisfaction.
 * **Category Discount Dependency:** Pairs category net revenue with average discount percentage to spot categories that depend heavily on markdowns to sell.
